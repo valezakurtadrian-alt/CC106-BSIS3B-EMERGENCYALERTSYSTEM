@@ -147,9 +147,9 @@ Email: valezakurtadrian@gmail.com
 Password: 12345678
 
 Note: These are sample test credentials for demonstration. Create the corresponding accounts in your system before using them to log in.
-## Screenshots
 
-[Replace these paths with actual screenshots committed to the repository.]
+
+## Screenshots
 
 ![Login page] ![alt text](<Screenshot 2026-12-10 131124.png>)
 ![Dashboard] ![alt text](<Screenshot 2026-12-10 131806.png>)
