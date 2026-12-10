@@ -138,12 +138,14 @@ BFP / Barangay Account
 
 Role: BFP/Barangay - (manages and publishes fire-related alerts and other emergency announcements, creates, manages, and publishes emergency alerts and community)
 Email: bfp.barangay@gmail.com
+
 Password: 12345678
 
 Recipient Account
 
 Role: Recipient (views published emergency alerts and announcements to stay informed about possible hazards and emergencies).
 Email: valezakurtadrian@gmail.com
+
 Password: 12345678
 
 Note: These are sample test credentials for demonstration. Create the corresponding accounts in your system before using them to log in.
@@ -151,11 +153,11 @@ Note: These are sample test credentials for demonstration. Create the correspond
 
 ## Screenshots
 
-![Login page] <img width="1067" height="527" alt="Screenshot 2026-12-10 131124" src="https://github.com/user-attachments/assets/bcab8997-a0e2-4ac0-9df6-a63a35069ce4" />
+[Login page] <img width="1067" height="527" alt="Screenshot 2026-12-10 131124" src="https://github.com/user-attachments/assets/bcab8997-a0e2-4ac0-9df6-a63a35069ce4" />
 
-![Dashboard] <img width="1070" height="662" alt="Screenshot 2026-12-10 131806" src="https://github.com/user-attachments/assets/157ac69c-6b75-4f70-ac4b-9bf95f306c3c" />
+[Dashboard] <img width="1070" height="662" alt="Screenshot 2026-12-10 131806" src="https://github.com/user-attachments/assets/157ac69c-6b75-4f70-ac4b-9bf95f306c3c" />
 
-![Record listing] <img width="1085" height="513" alt="Screenshot 2026-12-10 131831" src="https://github.com/user-attachments/assets/3dd41ee6-b2c3-496d-8de4-79c3987708b3" />
+[Record listing] <img width="1085" height="513" alt="Screenshot 2026-12-10 131831" src="https://github.com/user-attachments/assets/3dd41ee6-b2c3-496d-8de4-79c3987708b3" />
 
 
 ## Troubleshooting
